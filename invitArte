@@ -1,0 +1,61 @@
+tml
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      text-align: center;
+    }
+    .hero {
+      background: linear-gradient(#000000aa, #000000aa),
+                  url("https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e");
+      background-size: cover;
+      color: white;
+      padding: 80px 20px;
+    }
+    .card {
+      background: white;
+      margin: -40px auto 30px;
+      padding: 30px;
+      max-width: 500px;
+      border-radius: 10px;
+    }
+    button {
+      background: #c59d5f;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero">
+    <h1>María & Juan</h1>
+    <p>¡Nos casamos!</p>
+  </div>
+
+  <div class="card">
+    <h2>📅 20 de Agosto 2026</h2>
+    <p>📍 Salón Los Olivos</p>
+
+    <p>Te esperamos para compartir este momento especial.</p>
+
+    <button onclick="window.location.href='https://forms.gle/'">
+      Confirmar asistencia
+    </button>
+  </div>
+
+</body>
+</html>
